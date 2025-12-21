@@ -8,5 +8,24 @@ Extract the digits and calculate the final cost after the discount.
 
  */
 public class J13_FinalCost {
+    public static void main(String[] args) {
+        int laptopPrice = 85000;
+        int mousePrice = 2500;
+        double discountRate = 0.15; // 15% discount
+
+
+        int totalBeforeDiscount = laptopPrice + mousePrice;
+
+
+        double discountAmount = totalBeforeDiscount * discountRate;
+
+
+        double finalCost = totalBeforeDiscount - discountAmount;
+        System.out.println("Final cost after discount: " + finalCost + " tk");
+
+        // Format output with comma separator
+        System.out.println("\n✅ Output: " + String.format("%,d", (int)finalCost) + " tk");
+    }
+
 
 }

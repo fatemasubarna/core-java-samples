@@ -8,5 +8,16 @@ Find the number of 5-mark and 10-mark questions.
  */
 
 public class J15_FindNumber {
+    public static void main(String[] args) {
+
+        int totalQuestions = 15;
+        int totalMarks = 100;
+
+        int tenMarkQuestions = (totalMarks - (totalQuestions * 5)) / 5;
+        int fiveMarkQuestions = totalQuestions - tenMarkQuestions;
+
+        System.out.println("5-mark questions: " + fiveMarkQuestions);
+        System.out.println("10-mark questions: " + tenMarkQuestions);
+    }
 
 }
